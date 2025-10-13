@@ -1,0 +1,9 @@
+# Binarios de compilación
+*.exe
+*.o
+*.out
+
+# Archivos temporales
+*.log
+*.tmp
+*.swp
