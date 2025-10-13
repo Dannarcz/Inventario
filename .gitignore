@@ -3,4 +3,5 @@ inventario
 *.o
 *.out
 *.exe
+.vscode/
 
