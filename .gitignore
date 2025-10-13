@@ -1,10 +1,6 @@
-# Binarios de compilación
-*.exe
+# Ignorar archivos compilados
+inventario
 *.o
 *.out
+*.exe
 
-# Archivos temporales
-*.log
-*.tmp
-*.swp
-.vscode/
